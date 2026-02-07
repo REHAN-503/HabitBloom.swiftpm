@@ -1,0 +1,150 @@
+{
+  "motivation_messages": [
+    {
+      "id": "motivation_1",
+      "message": "Every small step you take toward showing up for yourself matters deeply. You're building something beautiful.",
+      "category": "encouragement"
+    },
+    {
+      "id": "motivation_2",
+      "message": "Your worth isn't measured by perfect streaks. It's measured by your willingness to begin again.",
+      "category": "self_compassion"
+    },
+    {
+      "id": "motivation_3",
+      "message": "The fact that you're here right now, choosing growth over comfort, speaks to your inner strength.",
+      "category": "recognition"
+    },
+    {
+      "id": "motivation_4",
+      "message": "Progress isn't always linear, and that's perfectly okay. What matters is the direction of your heart.",
+      "category": "gentle_reminder"
+    },
+    {
+      "id": "motivation_5",
+      "message": "You're creating space for the person you're becoming. Honor that process with patience.",
+      "category": "growth_mindset"
+    },
+    {
+      "id": "motivation_6",
+      "message": "Taking care of yourself isn't selfish—it's necessary. You can't pour from an empty cup.",
+      "category": "self_care"
+    },
+    {
+      "id": "motivation_7",
+      "message": "Today's version of you is doing the best they can with what they have right now.",
+      "category": "self_compassion"
+    },
+    {
+      "id": "motivation_8",
+      "message": "The habits you're building today are seeds that will bloom into meaningful change.",
+      "category": "future_perspective"
+    },
+    {
+      "id": "motivation_9",
+      "message": "It's not about being perfect—it's about being present and kind with yourself.",
+      "category": "process_focus"
+    },
+    {
+      "id": "motivation_10",
+      "message": "You're exactly where you need to be in your journey. Trust your own timing.",
+      "category": "patience"
+    },
+    {
+      "id": "motivation_11",
+      "message": "The consistency you're showing yourself proves how much you truly value your growth.",
+      "category": "recognition"
+    },
+    {
+      "id": "motivation_12",
+      "message": "Rest when you need to. The goal isn't to exhaust yourself—it's to sustain positive change.",
+      "category": "balance"
+    },
+    {
+      "id": "motivation_13",
+      "message": "Small daily actions compound into significant transformations over time.",
+      "category": "compound_effect"
+    },
+    {
+      "id": "motivation_14",
+      "message": "Showing up for yourself is a revolutionary act of self-love in our busy world.",
+      "category": "revolutionary_act"
+    },
+    {
+      "id": "motivation_15",
+      "message": "Remember that growth is just as valuable as achievement in building healthy habits.",
+      "category": "growth_mindset"
+    },
+    {
+      "id": "motivation_16",
+      "message": "The version of yourself who returns tomorrow after an imperfect today is courage personified.",
+      "category": "encouragement"
+    },
+    {
+      "id": "motivation_17",
+      "message": "Let this space remind you of how worthy you are of investment—yours into you.",
+      "category": "worth_reminder"
+    }
+  ],
+  
+  "completion_messages": [
+    {
+      "id": "completion_1",
+      "message": "Beautiful work! You've honored your commitment to yourself today."
+    },
+    {
+      "id": "completion_2",
+      "message": "Wonderful! Taking this moment for yourself makes such a difference."
+    },
+    {
+      "id": "completion_3",
+      "message": "You did it! Every day you choose yourself is a victory worth celebrating."
+    },
+    {
+      "id": "completion_4",
+      "message": "Gentle and consistent—that's the way forward. Well done today!"
+    },
+    {
+      "id": "completion_5",
+      "message": "Your dedication to showing up for yourself is truly inspiring."
+    }
+  ],
+  
+  "streak_encouragement": [
+    {
+      "id": "streak_1",
+      "days": 1,
+      "message": "Perfect start! You've taken your first beautiful step toward consistency."
+    },
+    {
+      "id": "streak_2",
+      "days": 3,
+      "message": "Three days of showing up for yourself—this is where real momentum begins."
+    },
+    {
+      "id": "streak_3",
+      "days": 7,
+      "message": "A full week of dedication! You're building something meaningful here."
+    },
+    {
+      "id": "streak_4",
+      "days": 14,
+      "message": "Two weeks of consistent self-care. Your commitment is beautiful to witness."
+    },
+    {
+      "id": "streak_5",
+      "days": 30,
+      "message": "One month of showing up for yourself! This is real, sustainable progress."
+    },
+    {
+      "id": "streak_6",
+      "days": 60,
+      "message": "Two months of dedication—you're truly transforming your daily experience."
+    },
+    {
+      "id": "streak_7",
+      "days": 90,
+      "message": "Three months of consistency! This pattern now serves who you're becoming."
+    }
+  ]
+}
